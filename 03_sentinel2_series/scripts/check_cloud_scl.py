@@ -1,5 +1,5 @@
 # Input: SCL (scene classification, 20 m) of each .SAFE in data/raw/, extent GeoPackages in project/.
-# Output: number and % of cloud and cloud-shadow pixels inside each crop.
+# Output: number and % of cloud and cloud-shadow pixels inside each crop, and the crop's column and row offsets on the 20 m grid.
 
 from pathlib import Path
 
@@ -23,4 +23,4 @@ for number, tile in TILES.items():
         scl = src.read(1, window=window)
     cloudy = np.isin(scl, CLOUD_CLASSES)
     percent = cloudy.mean() * 100
-    print(f"{number} {tile}: {scl.size} px, {cloudy.sum()} cloud/shadow ({percent:.2f} %)")
+    print(f"{number} {tile}: {scl.size} px, {cloudy.sum()} cloud/shadow ({percent:.2f} %), col {window.col_off:g}, row {window.row_off:g}")

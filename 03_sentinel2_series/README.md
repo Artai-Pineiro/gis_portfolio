@@ -69,7 +69,7 @@ Processed in QGIS 3.44 (GDAL tools, Raster Calculator, print layouts) and Python
 
     ![NDVI histograms of the Montérégie and Malartic cards](maps/ndvi_histograms.png)
 
-4. **Pixel grid**: reading each crop from the 20 m SCL with `rasterio.windows.from_bounds` gives whole-number row and column offsets (for example column 2890, row 2505 for card 01), which confirms the crop edges lie on the tile grid.
+4. **Pixel grid** (`scripts/check_cloud_scl.py`): each crop's window on the 20 m SCL, from `rasterio.windows.from_bounds`, starts at whole-number column and row offsets (2890, 2505 for card 01; 627, 3145 for card 02; 1950, 2450 for hero 09), which confirms the crop edges lie on the tile grid.
 
 ## Result
 
