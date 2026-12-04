@@ -10,6 +10,10 @@ dependencies:
   - libgdal-hdf5
   - libgdal-pdf
   - geopandas
+  - pandas
+  - numpy
+  - pyogrio
+  - pyproj
   - rasterio
   - rioxarray
   - python-duckdb

@@ -1,6 +1,6 @@
 from pathlib import Path
 
-project = "02_bernal_heights_contours"
+project = "03_sentinel2_series"
 base = Path(__file__).parent / project
 print(base)
 

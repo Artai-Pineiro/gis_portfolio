@@ -10,3 +10,4 @@ python_practice/
 *.gpkg-wal
 *_backup_*.qgz
 *.pdf.aux.xml
+03_sentinel2_series/data/
