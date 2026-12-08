@@ -1,6 +1,6 @@
 from pathlib import Path
 
-project = "03_sentinel2_series"
+project = "04_nsrs2022_datum_shift"
 base = Path(__file__).parent / project
 print(base)
 
