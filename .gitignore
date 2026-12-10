@@ -11,3 +11,4 @@ python_practice/
 *_backup_*.qgz
 *.pdf.aux.xml
 03_sentinel2_series/data/
+04_nsrs2022_datum_shift/data/raw/cb_*
