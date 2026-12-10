@@ -1,4 +1,4 @@
-# Input: none. The grid limits come from the North Carolina outline in the Census file cb_2023_us_state_5m.
+# Input: none. The grid limits come from the North Carolina outline in the Census file cb_2025_us_state_5m.
 # Output: data/raw/ncat_input_nc_grid.csv, the upload file for NCAT Multipoint Conversion.
 
 from pathlib import Path
